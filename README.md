@@ -2,7 +2,7 @@
 
 ### AI/ML Engineer | Deep Learning | Generative AI
 
-M.Tech Software Engineering student passionate about Artificial Intelligence, Machine Learning, and building intelligent applications.
+M.Tech Software Engineering student passionate about learning Artificial Intelligence, Machine Learning and building intelligent applications.
 
 I enjoy exploring how AI works under the hood and translating concepts into practical, real-world projects.
 
