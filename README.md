@@ -21,7 +21,7 @@
 | Degree | Institute |
 |---|---|
 | **M.Tech, Software Engineering** (ongoing) | Veermata Jijabai Technological Institute (VJTI), Mumbai |
-| **B.E., Computer Science (AI/ML)** | Completed |
+| **B.E., Computer Science (AI/ML)** | Lokmanya Tilak College of Engineering |
 
 ---
 
