@@ -42,7 +42,7 @@ M.Tech Software Engineering student at **VJTI Mumbai**, focused on building AI a
 |---|---|---|
 | **[Tech Digest Agent](https://github.com/AyushBhor04/tech-digest-agent)** | Automated tech news pipeline: fetches articles, extracts content, summarizes with an LLM, and emails a daily digest. | Python, LLMs, Automation |
 | **Jarvis – Personal AI Assistant** *(private)* | Python-based personal assistant for task automation and everyday help. | Python, LLMs |
-| **[100 Days of ML](https://github.com/AyushBhor04/100-days-of-ml)** | Complete machine learning journey: algorithms implemented and explained step by step, from fundamentals to model evaluation. | Python, scikit-learn, NumPy, Pandas |
+| **[100 Days of ML](https://github.com/AyushBhor04/Machine-Learning)** | Complete machine learning journey: algorithms implemented and explained step by step, from fundamentals to model evaluation. | Python, scikit-learn, NumPy, Pandas |
 | **[100 Days of DL](https://github.com/AyushBhor04/100-days-of-dl)** | Deep learning journey (in progress): perceptron, ANNs, backpropagation, binary and multiclass classification. | Python, Deep Learning |
 
 ---
